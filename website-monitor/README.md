@@ -2,6 +2,8 @@
 
 Checks a web page for changes and notifies you when it changes.
 
+[中文 README](README_zh.md)
+
 ## Install
 
 ```bash

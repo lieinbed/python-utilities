@@ -4,6 +4,8 @@ A collection of small, practical Python tools for automation, data cleaning, and
 
 **Python:** 3.10+ (developed and tested on Python 3.12)
 
+[中文 README](README_zh.md)
+
 ## Tools
 
 | Tool | What it does | Run it |

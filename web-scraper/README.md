@@ -2,6 +2,8 @@
 
 Scrapes quotes from a public demo site (`quotes.toscrape.com`) and saves them to CSV.
 
+[中文 README](README_zh.md)
+
 ## Install
 
 ```bash

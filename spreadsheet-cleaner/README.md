@@ -2,6 +2,8 @@
 
 Cleans, de-duplicates, and merges CSV / Excel files.
 
+[中文 README](README_zh.md)
+
 ## Install
 
 ```bash
